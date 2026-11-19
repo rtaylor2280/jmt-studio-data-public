@@ -4,7 +4,8 @@
     "error-messages": {
       "file": "error-messages.locked.json",
       "version": 4,
-      "updated": "2026-11-18"
+      "updated": "2026-11-18",
+      "sha256": "7c4a12aa4a366d901ba5dce762972e0cbebb1b1eba9c84aa2b6aa982f869b42a"
     },
     "font-catalogue": {
       "file": "font-catalogue.json",
