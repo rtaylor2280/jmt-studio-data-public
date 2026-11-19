@@ -1,0 +1,16 @@
+{
+  "schema": 1,
+  "datasets": {
+    "error-messages": {
+      "file": "error-messages.locked.json",
+      "version": 4,
+      "updated": "2026-11-18"
+    },
+    "font-catalogue": {
+      "file": "font-catalogue.json",
+      "version": 8,
+      "updated": "2026-11-19",
+      "sha256": "4ba23da2706383e7aea7fff753f155cd6c3dbd588836a36d2090657487ae44c5"
+    }
+  }
+}
