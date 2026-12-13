@@ -3,9 +3,9 @@
   "datasets": {
     "error-messages": {
       "file": "error-messages.locked.json",
-      "version": 5,
-      "updated": "2026-12-06",
-      "sha256": "bf3bd29dd6be2b88e1e914627e765a8888180ded0e50cf48f996e027ad77aa9f"
+      "version": 6,
+      "updated": "2026-12-13",
+      "sha256": "48affe12454a9f26fa319f54ef690456344de071fc4b0ebcf42f45cee6ed1261"
     },
     "font-catalogue": {
       "file": "font-catalogue.json",
