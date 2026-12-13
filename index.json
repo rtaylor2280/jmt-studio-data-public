@@ -15,9 +15,9 @@
     },
     "guide": {
       "file": "guide.json",
-      "version": 4,
+      "version": 5,
       "updated": "2026-12-13",
-      "sha256": "4b1f83e4847e0b03f8964abdaca10a0c790c50e2c9dd7db0c25f186c169b0f2a"
+      "sha256": "5c79e2f739ae3f30dac11a765048b9bda2fa1b11542c2eef6812c07461b717dd"
     }
   }
 }
