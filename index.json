@@ -9,15 +9,9 @@
     },
     "font-catalogue": {
       "file": "font-catalogue.json",
-      "version": 9,
-      "updated": "2026-11-19",
-      "sha256": "fdfc1ccee1bd16a308d26a235c78140230ff4373a035a96ac9a671f6328c5386"
-    },
-    "guide": {
-      "file": "guide.json",
-      "version": 5,
-      "updated": "2026-12-13",
-      "sha256": "5c79e2f739ae3f30dac11a765048b9bda2fa1b11542c2eef6812c07461b717dd"
+      "version": 12,
+      "updated": "2026-12-15",
+      "sha256": "1e73a230fda5575e43329ea4033cb31ec77207e598988866f74a262431b64174"
     }
   }
 }
