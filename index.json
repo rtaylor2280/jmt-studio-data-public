@@ -1,8 +1,8 @@
 {
   "schema": 1,
   "studioData": {
-    "version": "1.8",
-    "sequence": 8,
+    "version": "1.9",
+    "sequence": 9,
     "updated": "2026-12-18"
   },
   "datasets": {
@@ -20,9 +20,9 @@
     },
     "guide": {
       "file": "guide.json",
-      "version": 9,
+      "version": 10,
       "updated": "2026-12-18",
-      "sha256": "4b6c1c019704f4f0722db64fb37dfb1e6c0207e583525feae9da7ffaa94221de"
+      "sha256": "4508b0391c3892ad66ba3fdf2f8d0c96ea8c02be3511d8509675c62bc4fc3920"
     }
   }
 }
