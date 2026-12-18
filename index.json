@@ -1,5 +1,10 @@
 {
   "schema": 1,
+  "studioData": {
+    "version": "1.8",
+    "sequence": 8,
+    "updated": "2026-12-18"
+  },
   "datasets": {
     "error-messages": {
       "file": "error-messages.locked.json",
