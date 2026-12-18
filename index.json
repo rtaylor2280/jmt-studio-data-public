@@ -12,6 +12,12 @@
       "version": 13,
       "updated": "2026-12-16",
       "sha256": "af5b8fdf160fc054ea19ba5c651f31e5e97a3e3bb8b419deaf8f3ef08e1517ac"
+    },
+    "guide": {
+      "file": "guide.json",
+      "version": 7,
+      "updated": "2026-12-17",
+      "sha256": "6fdae159483aee271c1c0bc0326fbda66760bd91e85f5e8f3b782df191aa5b99"
     }
   }
 }
