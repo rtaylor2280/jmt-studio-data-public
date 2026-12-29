@@ -1,7 +1,7 @@
 {
   "schema": 1,
-  "version": 11,
-  "updated": "2026-12-20",
+  "version": 12,
+  "updated": "2026-12-29",
   "chooser": {
     "title": "Welcome to JMT Studio",
     "text": "How can we help you get started? You can take this tour again any time from the gear at the top right.",
@@ -339,6 +339,49 @@
       ],
       "mark": "ring",
       "place": "right",
+      "minAppVersion": "1.8.2",
+      "maxAppVersion": "1.8.2"
+    },
+    {
+      "id": "ending-config",
+      "event": "chose:q-cable:*",
+      "afterEvents": "chose:q-config:here",
+      "afterScope": "session",
+      "repeat": true,
+      "level": "beginner",
+      "leadIns": [
+        {
+          "ifEvent": "chose:q-cable:no",
+          "text": "Proffie boards use micro USB, and in most sabers there isn't room for a straight plug to fit, so it takes a right angle micro USB cable or adapter. The cable has to carry data: many only charge. If you're not sure what your saber needs, ask whoever installed or sold it."
+        }
+      ],
+      "needs": {
+        "head": "Before you start, you'll need:",
+        "items": [
+          {
+            "ifEvent": "chose:q-reader:no",
+            "text": "a microSD card reader"
+          },
+          {
+            "ifEvent": "chose:q-cable:no",
+            "text": "a right angle micro USB data cable"
+          }
+        ]
+      },
+      "text": "When you're ready, open your config. We'll be right here with tips as you go. Turn them down, or take this again, from the gear.",
+      "needsText": "Once you have it, we'll walk you through the rest. When you're ready, open your config. We'll be right here with tips as you go.",
+      "link": {
+        "label": "See what these look like",
+        "url": "https://jmtfoundry.com/getting-connected/",
+        "ifNeeds": true
+      },
+      "button": "Got it",
+      "target": [
+        "#btn-open-empty",
+        "#btn-open"
+      ],
+      "mark": "ring",
+      "place": "right",
       "linger": {
         "target": [
           "#btn-open-empty",
@@ -346,7 +389,50 @@
         ],
         "mark": "ring"
       },
-      "minAppVersion": "1.8.2"
+      "minAppVersion": "1.8.3"
+    },
+    {
+      "id": "ending-card",
+      "event": "chose:q-cable:*",
+      "unlessEvents": "chose:q-config:here",
+      "repeat": true,
+      "level": "beginner",
+      "leadIns": [
+        {
+          "ifEvent": "chose:q-cable:no",
+          "text": "Proffie boards use micro USB, and in most sabers there isn't room for a straight plug to fit, so it takes a right angle micro USB cable or adapter. The cable has to carry data: many only charge. If you're not sure what your saber needs, ask whoever installed or sold it."
+        }
+      ],
+      "needs": {
+        "head": "Before you start, you'll need:",
+        "items": [
+          {
+            "ifEvent": "chose:q-reader:no",
+            "text": "a microSD card reader"
+          },
+          {
+            "ifEvent": "chose:q-cable:no",
+            "text": "a right angle micro USB data cable"
+          }
+        ]
+      },
+      "text": "When you're ready: turn your saber off, take the SD card out carefully, and put it in your card reader. Then choose Read my Proffie SD card. Not sure where the card is or how to reach it? Ask whoever installed or sold your saber. We'll be right here with tips as you go.",
+      "needsText": "Once you have them, we'll walk you through the rest: turn your saber off, take the SD card out carefully, put it in your card reader, and choose Read my Proffie SD card. Not sure where the card is? Ask whoever installed or sold your saber.",
+      "link": {
+        "label": "See what these look like",
+        "url": "https://jmtfoundry.com/getting-connected/",
+        "ifNeeds": true
+      },
+      "button": "Got it",
+      "target": [
+        "#link-sdcard-empty",
+        "#btn-sf-import-sd-empty"
+      ],
+      "mark": "ring",
+      "place": "right",
+      "minAppVersion": "1.8.2",
+      "when": "no-config",
+      "maxAppVersion": "1.8.2"
     },
     {
       "id": "ending-card",
@@ -394,8 +480,50 @@
         ],
         "mark": "ring"
       },
-      "minAppVersion": "1.8.2",
+      "minAppVersion": "1.8.3",
       "when": "no-config"
+    },
+    {
+      "id": "ending-card-open",
+      "event": "chose:q-cable:*",
+      "unlessEvents": "chose:q-config:here",
+      "repeat": true,
+      "level": "beginner",
+      "leadIns": [
+        {
+          "ifEvent": "chose:q-cable:no",
+          "text": "Proffie boards use micro USB, and in most sabers there isn't room for a straight plug to fit, so it takes a right angle micro USB cable or adapter. The cable has to carry data: many only charge. If you're not sure what your saber needs, ask whoever installed or sold it."
+        }
+      ],
+      "needs": {
+        "head": "Before you start, you'll need:",
+        "items": [
+          {
+            "ifEvent": "chose:q-reader:no",
+            "text": "a microSD card reader"
+          },
+          {
+            "ifEvent": "chose:q-cable:no",
+            "text": "a right angle micro USB data cable"
+          }
+        ]
+      },
+      "text": "When you're ready: close your config first. Then turn your saber off, take the SD card out carefully, put it in your card reader, and choose Read my Proffie SD card. Not sure where the card is or how to reach it? Ask whoever installed or sold your saber. We'll be right here with tips as you go.",
+      "needsText": "Once you have them, we'll walk you through the rest: close your config, turn your saber off, take the SD card out carefully, put it in your card reader, and choose Read my Proffie SD card. Not sure where the card is? Ask whoever installed or sold your saber.",
+      "link": {
+        "label": "See what these look like",
+        "url": "https://jmtfoundry.com/getting-connected/",
+        "ifNeeds": true
+      },
+      "button": "Got it",
+      "target": [
+        "#btn-close"
+      ],
+      "mark": "ring",
+      "place": "below",
+      "minAppVersion": "1.8.2",
+      "when": "config-open",
+      "maxAppVersion": "1.8.2"
     },
     {
       "id": "ending-card-open",
@@ -441,7 +569,7 @@
         ],
         "mark": "ring"
       },
-      "minAppVersion": "1.8.2",
+      "minAppVersion": "1.8.3",
       "when": "config-open"
     }
   ],
