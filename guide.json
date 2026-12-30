@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "version": 13,
+  "version": 14,
   "updated": "2026-12-30",
   "chooser": {
     "title": "Welcome to JMT Studio",
@@ -75,6 +75,16 @@
           "link": {
             "label": "Open Customizing Your Proffie",
             "url": "https://jmtfoundry.com/proffie-basics/"
+          }
+        },
+        {
+          "tab": "config",
+          "place": "center",
+          "title": "Support JMT Studio",
+          "text": "A lot of work went into JMT Studio, and it's free to use. If it saves you time, a small contribution is greatly appreciated and goes a long way toward what comes next.",
+          "link": {
+            "label": "Support on Ko-fi",
+            "url": "https://ko-fi.com/jmt"
           }
         },
         {
@@ -157,6 +167,16 @@
           "target": "#btn-vp-download",
           "title": "OS Versions",
           "text": "One install of each ProffieOS version, shared by all your configs. Download official releases here, or import a ProffieOS folder you already have."
+        },
+        {
+          "tab": "config",
+          "place": "center",
+          "title": "Support JMT Studio",
+          "text": "A lot of work went into JMT Studio, and it's free to use. If it saves you time, a small contribution is greatly appreciated and goes a long way toward what comes next.",
+          "link": {
+            "label": "Support on Ko-fi",
+            "url": "https://ko-fi.com/jmt"
+          }
         }
       ]
     },
@@ -209,6 +229,16 @@
           "target": "#btn-vp-download",
           "title": "OS Versions",
           "text": "One install per version, shared by every config. When a config or board needs a version you don't have, JMT Studio offers to download it."
+        },
+        {
+          "tab": "config",
+          "place": "center",
+          "title": "Support JMT Studio",
+          "text": "A lot of work went into JMT Studio, and it's free to use. If it saves you time, a small contribution is greatly appreciated and goes a long way toward what comes next.",
+          "link": {
+            "label": "Support on Ko-fi",
+            "url": "https://ko-fi.com/jmt"
+          }
         }
       ]
     }
