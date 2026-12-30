@@ -1,7 +1,7 @@
 {
   "schema": 1,
-  "version": 12,
-  "updated": "2026-12-29",
+  "version": 13,
+  "updated": "2026-12-30",
   "chooser": {
     "title": "Welcome to JMT Studio",
     "text": "How can we help you get started? You can take this tour again any time from the gear at the top right.",
@@ -571,6 +571,50 @@
       },
       "minAppVersion": "1.8.3",
       "when": "config-open"
+    },
+    {
+      "id": "get-proffieos",
+      "event": "config-opened",
+      "when": "config-open",
+      "level": "beginner",
+      "delay": 1.5,
+      "text": "To check and load your config, Studio needs ProffieOS, the program your saber runs. Click Get ProffieOS to download it. Studio will set it up for you.",
+      "button": "Got it",
+      "target": "#bp-btn-get-proffieos",
+      "mark": "ring",
+      "place": "below",
+      "minAppVersion": "1.8.2"
+    },
+    {
+      "id": "save-card-config",
+      "when": "config-open",
+      "level": "beginner",
+      "unlessEvents": "config-saved",
+      "text": "This config came from your saber's card, so it isn't saved on this computer yet. Click Save and give it a name you'll recognize, like your saber's name. Keep it somewhere you'll find it again: a Configs folder in Documents works well.",
+      "button": "Got it",
+      "target": "#btn-save",
+      "mark": "ring",
+      "place": "below",
+      "minAppVersion": "1.8.2",
+      "event": "config-from-card",
+      "whenHidden": "#bp-btn-get-proffieos",
+      "delay": 1
+    },
+    {
+      "id": "save-card-config",
+      "when": "config-open",
+      "level": "beginner",
+      "unlessEvents": "config-saved",
+      "text": "This config came from your saber's card, so it isn't saved on this computer yet. Click Save and give it a name you'll recognize, like your saber's name. Keep it somewhere you'll find it again: a Configs folder in Documents works well.",
+      "button": "Got it",
+      "target": "#btn-save",
+      "mark": "ring",
+      "place": "below",
+      "minAppVersion": "1.8.2",
+      "event": "version-installed",
+      "afterEvents": "config-from-card",
+      "afterScope": "session",
+      "delay": 1
     }
   ],
   "lessons": []
