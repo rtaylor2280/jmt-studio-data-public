@@ -1,8 +1,8 @@
 {
   "schema": 1,
   "studioData": {
-    "version": "1.13",
-    "sequence": 13,
+    "version": "1.14",
+    "sequence": 14,
     "updated": "2026-12-30"
   },
   "datasets": {
@@ -14,9 +14,9 @@
     },
     "font-catalogue": {
       "file": "font-catalogue.json",
-      "version": 14,
-      "updated": "2026-12-29",
-      "sha256": "cadd2bab5912cd9c393c114dd694653ce72a2532ba3778211e499d77954962b6"
+      "version": 15,
+      "updated": "2026-12-30",
+      "sha256": "9fea0ef2a92e2f777cadefa8524056fd8ffd53f9f329813ef4d4931c5f7c4380"
     },
     "guide": {
       "file": "guide.json",
