@@ -24,4 +24,4 @@ This tool does not include ProffieOS. Users must supply their own copy.
 
 Generated configurations remain fully accessible and editable by the user.
 
-Copyright © 2026 Ryan Taylor. All rights reserved.
+Copyright © 2026 Ryan Taylor (JMT). All rights reserved.
